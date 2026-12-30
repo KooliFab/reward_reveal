@@ -1,0 +1,31 @@
+name: reward_reveal
+description: >-
+  Reward animation for Flutter. A gift box, treasure chest, loot box or egg
+  opens, shows the prize with confetti, then flies it to the inventory.
+version: 0.1.0
+repository: https://github.com/KooliFab/reward_reveal
+issue_tracker: https://github.com/KooliFab/reward_reveal/issues
+# Remove this line to allow publishing on pub.dev.
+publish_to: none
+topics:
+  - animation
+  - gamification
+  - rewards
+  - confetti
+  - games
+screenshots:
+  - description: A gift box, an egg, a pixel-art parcel and a trophy, revealed.
+    path: doc/reveals.webp
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
